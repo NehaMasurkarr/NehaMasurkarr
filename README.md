@@ -15,11 +15,12 @@
 
 
 
-- 📚 I'm a **Computer Science Engineering (Data Science) graduate** (2024) from [D.J. Sanghvi College of Engineering.](https://www.djsce.ac.in/)
-- 📚 I am currently pursuing a Master's degree in **Data Science** at [Stevens Institute of Technology.](https://www.stevens.edu/)
-- 🌱 I’m certified AWS Cloud Solutions Architect
-- 🌱 Throughout my course, I've learnt about Machine Learning, Artificial Intelligence, Social Network Analysis, Front-End Web Development and Data Structures-Algorithms.
-
+- 🎓 Master's in **Data Science** from [Stevens Institute of Technology](https://www.stevens.edu/).
+- 🎓 Bachelor's in **Computer Science Engineering (Data Science)** from [D.J. Sanghvi College of Engineering](https://www.djsce.ac.in/).
+- - 💼 Former intern at the **Metropolitan Transportation Authority (MTA)**, New York.
+- 💻 Experienced in **Machine Learning, Deep Learning, Generative AI, Agentic AI, NLP, Computer Vision, and Data Engineering**.
+- 🚀 Passionate about building scalable AI/ML systems and data-driven solutions to real-world problems.
+- 🚀 Building scalable machine learning pipelines, LLM-powered applications, and intelligent data-driven systems.
 <!-- Contact -->
 <!-- Contact -->
 
