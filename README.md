@@ -10,7 +10,7 @@
 
 - 🎓 Master's in **Data Science** from [Stevens Institute of Technology](https://www.stevens.edu/).
 - 🎓 Bachelor's in **Computer Science Engineering (Data Science)** from [D.J. Sanghvi College of Engineering](https://www.djsce.ac.in/).
-- 💼 Former Data Science & Analytics Intern at the **Metropolitan Transportation Authority (MTA)**, New York.
+- 💼 Former intern at the **Metropolitan Transportation Authority (MTA)**, New York.
 - 💻 Experienced in **Machine Learning, Deep Learning, Generative AI, Agentic AI, NLP, Computer Vision, and Data Engineering**.
 - 🚀 Building scalable machine learning systems, LLM-powered applications, and end-to-end data pipelines.
 
@@ -18,6 +18,16 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nehasitarammasurkar/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehasmasurkar@gmail.com)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [HonestFeed](https://github.com/NehaMasurkarr/HonestFeed) | Short-video recommendation system exploring user preferences, exposure bias, and personalized retrieval. | PyTorch, PySpark, FAISS, KuaiRand |
+| [HumanFlow](https://github.com/NehaMasurkarr/humanflow) | Migration analytics platform with ML forecasting, interactive 3D visualization, and natural-language SQL queries. | Python, PostgreSQL, XGBoost, LangGraph |
+| [AI Interviewer](https://github.com/NehaMasurkarr/ai-interviewer) | AI-powered interview framework for contextual question generation and structured interview processing. | Python, LLMs, RAG, NLP, Streamlit |
 
 ---
 
