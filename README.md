@@ -17,7 +17,7 @@
 
 - 🎓 Master's in **Data Science** from [Stevens Institute of Technology](https://www.stevens.edu/).
 - 🎓 Bachelor's in **Computer Science Engineering (Data Science)** from [D.J. Sanghvi College of Engineering](https://www.djsce.ac.in/).
-- - 💼 Former intern at the **Metropolitan Transportation Authority (MTA)**, New York.
+- 💼 Former intern at the **Metropolitan Transportation Authority (MTA)**, New York.
 - 💻 Experienced in **Machine Learning, Deep Learning, Generative AI, Agentic AI, NLP, Computer Vision, and Data Engineering**.
 - 🚀 Passionate about building scalable AI/ML systems and data-driven solutions to real-world problems.
 - 🚀 Building scalable machine learning pipelines, LLM-powered applications, and intelligent data-driven systems.
